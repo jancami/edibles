@@ -23,6 +23,14 @@ SIMBAD_TAP = ["https://simbad.cds.unistra.fr/simbad/sim-tap/sync",
               "https://simbad.harvard.edu/simbad/sim-tap/sync"]
 
 
+# Targets whose HD entry in SIMBAD is not the star we observed. HD 164740 in SIMBAD
+# sits ~29" from Herschel 36, which is where the telescope pointed (FITS headers, GOSSS).
+# SIMBAD's "HD 164740" is an ISM entry; the star's main id is "NAME Her 36SE", a name
+# that in the literature means the nearby infrared source, so we set the names by hand.
+SIMBAD_ID = {"HD164740": "NAME Her 36"}
+ALT_NAMES = {"HD164740": "Herschel 36; Her 36"}
+
+
 def hd_name(target):
     """'HD183143' -> 'HD 183143'"""
     return re.sub(r"^HD\s*", "HD ", target.strip())
@@ -67,7 +75,8 @@ def main():
         targets = sorted({row["target"] for row in csv.DictReader(f)},
                          key=lambda t: int(re.sub(r"\D", "", t)))
     names = [hd_name(t) for t in targets]
-    in_list = ",".join(f"'{n}'" for n in names)
+    query_ids = [SIMBAD_ID.get(t, n) for t, n in zip(targets, names)]
+    in_list = ",".join(f"'{q}'" for q in query_ids)
     adql = f"""
     SELECT i.id AS query_id, b.main_id, b.ra, b.dec, fv.flux AS vmag,
            fv.flux_err AS vmag_err, fv.bibcode AS vmag_bibcode, ids.ids
@@ -79,7 +88,7 @@ def main():
     """
     # SIMBAD pads HD numbers ('HD  22951'), so normalise whitespace before matching
     rows = {" ".join(r["query_id"].split()): r for r in tap_query(adql)}
-    missing = [n for n in names if n not in rows]
+    missing = [q for q in query_ids if q not in rows]
     if missing:
         raise SystemExit(f"SIMBAD did not resolve: {missing}")
 
@@ -88,9 +97,9 @@ def main():
         w = csv.writer(f)
         w.writerow(["target", "hd", "alt_names", "ra_deg", "dec_deg", "V", "V_err",
                     "V_ref", "simbad_main_id", "gaia_dr3"])
-        for t, n in zip(targets, names):
-            r = rows[n]
-            w.writerow([t, n, common_names(r["ids"]), f"{float(r['ra']):.6f}",
+        for t, n, q in zip(targets, names, query_ids):
+            r = rows[q]
+            w.writerow([t, n, ALT_NAMES.get(t, common_names(r["ids"])), f"{float(r['ra']):.6f}",
                         f"{float(r['dec']):.6f}", r["vmag"], r["vmag_err"],
                         r["vmag_bibcode"], " ".join(r["main_id"].split()), gaia_dr3(r["ids"])])
     print(f"wrote {out} ({len(targets)} targets)")

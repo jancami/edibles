@@ -75,8 +75,8 @@ in this order (agreed 2026-11-28):
 7. The 2020 EDIBLES target spreadsheet (last resort)
 
 Composite or peculiar stars are chosen by hand (`HAND_CHOICES`): γ Vel, θ Mus,
-Przybylski's star, HD 157978, HD 114886, β¹ Sco, Herschel 36.
-Range: O3.5 to B9.5 for 117 targets, plus 3 Wolf–Rayet systems (γ Vel, θ Mus, AG Car),
+Przybylski's star, HD 157978, HD 114886, β¹ Sco.
+Range: O3.5 to B9.5 for 118 targets, plus 3 Wolf–Rayet systems (γ Vel, θ Mus, AG Car),
 ο Sco (A5 II), HD 157978 (A1+A2+G0 composite) and HD 101065 (F8/G0p).
 
 **E(B−V)**: carried over from the old `../sightline_data` (Valencic+ 2004, or computed
@@ -106,14 +106,15 @@ fH2 78, Fstar 63 (of 124).
 Known issues and open questions:
 
 * **HD 61827**: Houk gives O8/9(Ib), other sources B3 Iab; check.
-* **Herschel 36 (HD 164740)**: the preferred type comes from the 2020 spreadsheet;
-  needs a published classification.
 * **E(B−V) missing** for 12 targets: HD 110432, HD 144217, HD 147932, HD 148184,
   HD 149757 (ζ Oph), HD 150136, HD 161056, HD 23466, HD 54239, HD 63804, HD 68273,
   HD 94910 (AG Car).
 * **Sources not in VizieR**, so not extracted (some enter indirectly via the
   Gudennavar/Jenkins compilations): Rachford+ 2002, 2009; Savage+ 1977; Bohlin+ 1978;
   Fitzpatrick+ 2019; Gordon+ 2009; Siebenmorgen+ 2023 (no per-star R(V) in VizieR).
+* **Herschel 36 (HD 164740)**: SIMBAD's "HD 164740" is an ISM entry ~29" from the star,
+  so `build_targets.py` queries "NAME Her 36" instead (main id "NAME Her 36SE"; the
+  position matches the FITS headers and GOSSS). Its V = 10.37 is from UCAC4.
 * Gudennavar+ 2012 N(H2) for HD 43384 is a typo and was dropped.
 * Shull+ 2021 f(H2) for HD 91824 and HD 152248 is inconsistent with their own column
   densities (kept as alternatives; our computed value is preferred).

@@ -1975,8 +1975,9 @@ HD164353,SpType,B5Ib,,,2009A&A...501..297Z,0,
 HD164353,SpType,B5Ib,,,2022A&A...668A..92W,0,
 HD164353,SpType,B5I,,,2020MNRAS.491.2280S,0,
 HD164353,SpType,B5Ib,,,2018A&A...616A.149M,0,
-HD164740,SpType,O7: V+sec.,,,EDIBLES_targets2020_EDIBLES,1,preferred: hand choice (Herschel 36; no published type in SIMBAD -- needs a proper reference)
+HD164740,SpType,O7: V+sec.,,,EDIBLES_targets2020_EDIBLES,0,
 HD164740,SpType,O7,,,EDIBLES_targets2020_MK,0,
+HD164740,SpType,O7: V + sec,,,2014ApJS..211...10S,1,preferred: GOSSS (rule)
 HD164906,SpType,B1IV+,,,2020A&A...641A..35S,1,preferred: Dark Dust (rule)
 HD164906,SpType,B0 Ve,,,EDIBLES_targets2020_EDIBLES,0,
 HD164906,SpType,B1 V,,,EDIBLES_targets2020_MK,0,

@@ -45,8 +45,6 @@ HAND_CHOICES = {
     "HD114886": ("O9-B0V", "2019AJ....158...46B", "binary; modern classification"),
     "HD144217": ("B0.5V", "1968ApJS...17..371L",
                  "bet01 Sco; SIMBAD's adopted source is not in its measurement list"),
-    "HD164740": ("O7: V+sec.", "EDIBLES_targets2020_EDIBLES",
-                 "Herschel 36; no published type in SIMBAD -- needs a proper reference"),
 }
 
 
