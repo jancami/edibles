@@ -1,0 +1,3 @@
+# Large raw archive tables: regenerate with query_eso.py
+eso_raw_all.csv
+eso_science_frames.csv

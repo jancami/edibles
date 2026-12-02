@@ -1,0 +1,25 @@
+-- raw
+SELECT dp_id, prog_id, period, object, target, ra, dec, ra_pnt, dec_pnt,
+  date_obs, exp_start, mjd_obs, exposure, dp_cat, dp_type, dp_tech, instrument, telescope,
+  ins_mode, grat_path, filter_path, slit_path, ob_id, ob_name, obs_mode,
+  tpl_id, tpl_name, tpl_start, tpl_seqno, tpl_expno, tpl_nexp, det_expid,
+  tel_airm_start, tel_airm_end, tel_alt, tel_az,
+  tel_ambi_fwhm_start, tel_ambi_fwhm_end, tel_ambi_rhum,
+  release_date, last_mod_date, origfile, access_estsize
+FROM dbo.raw
+WHERE prog_id LIKE '194.C-0833%'
+ORDER BY mjd_obs;
+
+-- uves
+SELECT dp_id, arm_name, grat_wlen, ins_mode AS uves_ins_mode, ob_targ_name, ob_start,
+  ob_container_id, ob_container_type, slit_wid, slit_len, det_win1_binx, det_win1_biny,
+  det_read_clock, exptime, dimm_fwhm_avg, dimm_fwhm_rms, moon_illu, night_flag, observing_mode
+FROM ist.uves
+WHERE prog_id LIKE '194.C-0833%';
+
+-- summary
+SELECT prog_id, dp_cat, COUNT(*) AS n, MIN(date_obs) AS first_date, MAX(date_obs) AS last_date
+FROM dbo.raw
+WHERE prog_id LIKE '194.C-0833%'
+GROUP BY prog_id, dp_cat;
+

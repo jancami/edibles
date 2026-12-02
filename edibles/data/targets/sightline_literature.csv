@@ -1,0 +1,635 @@
+target,parameter,value,err_lo,err_hi,reference,preferred,note
+HD22951,logNHI,21.04,0.15,0.12,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD22951,logNHI,21.04,0.167,0.12,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD22951,logNH2,20.46,0.18,0.18,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD22951,logNH2,20.46,0.319,0.182,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD22951,Fstar,0.73,0.05,0.05,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD23016,RV,2.3,,,2003AN....324..219W,0,
+HD23180,logNHI,20.82,0.09,0.09,1994ApJS...93..211D,0,corrected for stellar Lya (observed 20.85)
+HD23180,logNHI,20.88,0.16,0.13,2009ApJ...700.1299J,0,Jenkins flag e: N(HI) corrected for stellar Lya contamination (log g=3); original ref 1978ApJ...224..132B
+HD23180,logNHI,20.85,,,2012ApJS..199....8G,0,from compilation; original ref 2001ApJS..136..631S
+HD23180,logNH2,20.6,0.15,0.15,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD23180,logNH2,20.61,,,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...667.1002S
+HD23180,RV,2.75,,,2003AN....324..219W,0,
+HD23180,RV,3.11,0.39,0.39,2004ApJ...616..912V,0,
+HD23180,RV,3.14,0.22,0.22,2007ApJ...663..320F,0,
+HD23180,RV,3.14,0.31,0.31,2020A&A...641A..35S,0,
+HD23180,Fstar,0.84,0.06,0.06,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD23466,logNHI,21.18,0.229,0.149,2012ApJS..199....8G,0,upper limit; from compilation; original ref 1985ApJ...294..599S
+HD24398,logNHI,20.8,0.08,0.08,1994ApJS...93..211D,0,corrected for stellar Lya (observed 20.81)
+HD24398,logNHI,20.8,0.05,0.04,2009ApJ...700.1299J,0,Jenkins flag e: N(HI) corrected for stellar Lya contamination (log g=3); original ref 1978ApJ...224..132B
+HD24398,logNHI,20.81,0.044,0.04,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD24398,logNH2,20.67,0.18,0.18,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD24398,logNH2,20.67,,,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1075S
+HD24398,RV,2.63,,,2003AN....324..219W,0,
+HD24398,Fstar,0.88,0.05,0.05,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD27778,logNHI,20.35,,0.54,2009ApJ...700.1299J,0,no lower bound tabulated (upper bound only); Jenkins flag d: N(HI) corrected for stellar Lya contamination (log g=4); original ref 2004ApJ...613.1037C
+HD27778,logNHI,20.95,,,2012ApJS..199....8G,0,from compilation; original ref 2010MNRAS.404.1321W
+HD27778,logNH2,20.72,0.08,0.08,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD27778,logNH2,20.79,,,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...667.1002S
+HD27778,RV,2.59,0.24,0.24,2004ApJ...616..912V,0,
+HD27778,RV,2.68,0.15,0.15,2007ApJ...663..320F,0,
+HD27778,RV,2.79,0.59,0.59,2020A&A...641A..35S,0,
+HD27778,Fstar,1.19,0.07,0.07,2009ApJ...700.1299J,0,synthetic F* (F*s; no observed N(H))
+HD34748,logNHI,20.89,0.06,0.06,1994ApJS...93..211D,0,D&S table 2: suspected stellar Lya contamination and/or uncertain stellar parameters
+HD34748,logNHI,21.164,,,2012ApJS..199....8G,0,from compilation; original ref 1993ApJS...88...81A
+HD34748,RV,2.61,,,2003AN....324..219W,0,
+HD36486,logNHI,20.17,0.07,0.07,1994ApJS...93..211D,0,corrected for stellar Lya (observed 20.18)
+HD36486,logNHI,20.19,0.04,0.04,2009ApJ...700.1299J,0,original ref 2000ApJ...545..277S
+HD36486,logNHI,20.19,0.032,0.03,2012ApJS..199....8G,0,from compilation; original ref 2008A&A...481..381L
+HD36486,logNH2,14.68,0.26,0.26,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD36486,logNH2,14.58,,,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD36486,Fstar,0.54,0.02,0.02,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD36695,logNHI,20.7,0.09,0.09,1994ApJS...93..211D,0,
+HD36695,logNHI,20.7,0.119,0.093,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD36695,RV,2.45,,,2003AN....324..219W,0,
+HD36822,logNHI,20.84,0.07,0.07,1994ApJS...93..211D,0,corrected for stellar Lya (observed 20.85)
+HD36822,logNHI,20.81,0.09,0.08,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD36822,logNHI,20.85,0.081,0.068,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD36822,logNH2,19.32,0.15,0.15,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD36822,logNH2,19.32,0.23,0.15,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD36822,RV,2.64,,,2003AN....324..219W,0,
+HD36822,Fstar,0.74,0.08,0.08,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD36861,logNHI,20.81,0.12,0.12,1994ApJS...93..211D,0,
+HD36861,logNHI,20.78,0.13,0.1,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD36861,logNHI,20.79,0.094,0.077,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD36861,logNH2,19.12,0.2,0.2,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD36861,logNH2,19.11,0.147,0.11,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD36861,RV,2.46,,,2003AN....324..219W,0,
+HD36861,Fstar,0.57,0.04,0.04,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD36982,logNHI,21.55,0.1,0.1,1994ApJS...93..211D,0,corrected for stellar Lya (observed 21.57)
+HD36982,logNHI,21.57,0.13,0.1,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD36982,RV,4.84,0.52,0.52,2004ApJ...616..912V,0,
+HD36982,RV,5.6,0.25,0.25,2007ApJ...663..320F,0,
+HD37020,logNHI,21.48,0.11,0.11,1994ApJS...93..211D,0,
+HD37020,logNHI,21.48,0.148,0.11,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD37020,RV,6.33,0.6,0.6,2004ApJ...616..912V,0,
+HD37020,RV,5.77,0.21,0.21,2007ApJ...663..320F,0,
+HD37022,logNHI,21.54,0.11,0.11,1994ApJS...93..211D,0,
+HD37022,logNHI,21.54,0.148,0.11,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD37022,logNH2,17.55,,,2012ApJS..199....8G,0,upper limit; from compilation; original ref 1994ApJ...427..274D
+HD37022,RV,5.73,0.69,0.69,2004ApJ...616..912V,0,
+HD37022,RV,6.42,0.3,0.3,2007ApJ...663..320F,0,
+HD37023,logNHI,21.52,0.1,0.1,1994ApJS...93..211D,0,
+HD37023,logNHI,21.52,0.131,0.1,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD37023,RV,4.82,0.39,0.39,2004ApJ...616..912V,0,
+HD37041,logNHI,21.38,0.1,0.1,1994ApJS...93..211D,0,
+HD37041,logNHI,21.1,0.096,0.079,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD37041,RV,4.73,,,2003AN....324..219W,0,
+HD37041,RV,5.67,1.03,1.03,2004ApJ...616..912V,0,
+HD37061,logNHI,21.78,0.1,0.1,1994ApJS...93..211D,0,corrected for stellar Lya (observed 21.79)
+HD37061,logNHI,21.73,0.09,0.09,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD37061,logNHI,21.73,0.11,0.088,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD37061,RV,4.29,0.21,0.21,2004ApJ...616..912V,0,
+HD37061,RV,4.55,0.13,0.13,2007ApJ...663..320F,0,
+HD37061,Fstar,0.82,0.07,0.07,2009ApJ...700.1299J,0,synthetic F* (F*s; no observed N(H))
+HD37128,logNHI,20.48,0.11,0.11,1994ApJS...93..211D,0,corrected for stellar Lya (observed 20.49)
+HD37128,logNHI,20.45,0.1,0.08,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD37128,logNHI,20.4,0.099,0.08,2012ApJS..199....8G,0,from compilation; original ref 2008A&A...481..381L
+HD37128,logNH2,16.57,0.2,0.2,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD37128,logNH2,16.57,,,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD37128,Fstar,0.54,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD37367,logNHI,21.17,0.15,0.12,2009ApJ...700.1299J,0,Jenkins flag d: N(HI) corrected for stellar Lya contamination (log g=4); original ref 2004ApJ...613.1037C
+HD37367,logNHI,21.28,0.114,0.09,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD37367,logNH2,20.53,0.09,0.09,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD37367,logNH2,20.61,,,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1075S
+HD37367,RV,3.55,0.44,0.44,2004ApJ...616..912V,0,
+HD37367,RV,3.34,0.15,0.15,2007ApJ...663..320F,0,
+HD37367,Fstar,0.65,0.07,0.07,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD37903,logNHI,21.17,0.1,0.1,1994ApJS...93..211D,0,corrected for stellar Lya (observed 21.20)
+HD37903,logNHI,21.12,0.1,0.1,2009ApJ...700.1299J,0,Jenkins flag d: N(HI) corrected for stellar Lya contamination (log g=4); original ref 2004ApJ...613.1037C
+HD37903,logNHI,21.16,0.113,0.089,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD37903,logNH2,20.85,0.07,0.07,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD37903,logNH2,20.92,0.068,0.059,2012ApJS..199....8G,0,from compilation; original ref 2009ApJS..180..125R
+HD37903,RV,3.74,,,2003AN....324..219W,0,
+HD37903,RV,3.74,0.31,0.31,2004ApJ...616..912V,0,
+HD37903,RV,3.95,0.21,0.21,2007ApJ...663..320F,0,
+HD37903,RV,4.11,0.64,0.64,2020A&A...641A..35S,0,
+HD37903,Fstar,1.15,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD38771,logNHI,20.6,0.08,0.08,1994ApJS...93..211D,0,corrected for stellar Lya (observed 20.61)
+HD38771,logNHI,20.52,0.05,0.04,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD38771,logNHI,20.53,0.045,0.04,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD38771,logNH2,15.68,0.2,0.2,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD38771,logNH2,15.68,,,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD38771,Fstar,0.67,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD39680,logNHI,21.3,0.08,0.08,1994ApJS...93..211D,0,
+HD39680,logNHI,21.3,,,2012ApJS..199....8G,0,from compilation; original ref 2001ApJS..136..631S
+HD39680,logNHI,21.3,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD39680,logNH2,19.53,,,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...655..285S
+HD39680,logNH2,19.53,,,2021ApJ...911...55S,0,
+HD39680,fH2,0.033,,,2021ApJ...911...55S,0,
+HD39680,RV,4.73,,,2003AN....324..219W,0,
+HD40111,logNHI,21.03,0.09,0.09,1994ApJS...93..211D,0,corrected for stellar Lya (observed 21.04)
+HD40111,logNHI,20.9,0.09,0.08,2009ApJ...700.1299J,0,Jenkins flag e: N(HI) corrected for stellar Lya contamination (log g=3); original ref 1978ApJ...224..132B
+HD40111,logNHI,20.23,0.097,0.079,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD40111,logNH2,19.73,0.2,0.2,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD40111,logNH2,19.73,0.374,0.198,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD40111,RV,3.05,,,2003AN....324..219W,0,
+HD40111,Fstar,0.49,0.04,0.04,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD41117,logNHI,21.4,0.15,0.15,1994ApJS...93..211D,0,
+HD41117,logNHI,20.15,0.07,0.06,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD41117,logNH2,20.69,0.134,0.102,2012ApJS..199....8G,0,from compilation; original ref 2009ApJS..180..125R
+HD41117,RV,3.28,,,2003AN....324..219W,0,
+HD41117,RV,3.12,0.29,0.29,2004ApJ...616..912V,0,
+HD43384,logNHI,21.27,,0.305,2012ApJS..199....8G,0,from compilation; original ref 2009ApJS..180..125R
+HD43384,RV,3.29,,,2003AN....324..219W,0,
+HD45314,logNHI,21.04,0.09,0.09,1994ApJS...93..211D,0,
+HD45314,logNHI,21.04,,,2012ApJS..199....8G,0,from compilation; original ref 2001ApJS..136..631S
+HD45314,logNHI,21.04,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD45314,logNH2,20.6,,,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...688.1124S
+HD45314,logNH2,20.6,,,2021ApJ...911...55S,0,
+HD45314,fH2,0.421,,,2021ApJ...911...55S,0,
+HD45314,RV,3.21,,,2003AN....324..219W,0,
+HD45314,RV,4.42,0.3,0.3,2004ApJ...616..912V,0,
+HD49787,RV,2.39,,,2003AN....324..219W,0,
+HD50820,RV,4.39,,,2003AN....324..219W,0,
+HD53975,logNHI,21.1,0.08,0.08,1994ApJS...93..211D,0,
+HD53975,logNHI,21.13,0.06,0.06,2009ApJ...700.1299J,0,original ref 2006ApJ...653..345O
+HD53975,logNHI,21.14,0.068,0.059,2012ApJS..199....8G,0,from compilation; original ref 2008A&A...481..381L
+HD53975,logNH2,19.18,0.04,0.04,2009ApJ...700.1299J,0,original ref 2006ApJ...653..345O
+HD53975,logNH2,19.23,,,2012ApJS..199....8G,0,from compilation; original ref 1978ApJ...224..132B
+HD53975,RV,3.25,,,2003AN....324..219W,0,
+HD53975,Fstar,0.45,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD54439,RV,2.88,,,2003AN....324..219W,0,
+HD54439,RV,2.73,0.33,0.33,2004ApJ...616..912V,0,
+HD54439,RV,2.57,0.17,0.17,2007ApJ...663..320F,0,
+HD54662,logNHI,21.23,0.1,0.1,1994ApJS...93..211D,0,
+HD54662,logNHI,21.38,0.15,0.11,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD54662,logNHI,21.23,0.13,0.1,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD54662,logNH2,20.0,0.18,0.18,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD54662,logNH2,20.0,,,2012ApJS..199....8G,0,from compilation; original ref 1994ApJ...424..772F
+HD54662,RV,3.12,,,2003AN....324..219W,0,
+HD54662,Fstar,0.89,0.09,0.09,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD55879,logNHI,20.87,0.08,0.08,1994ApJS...93..211D,0,corrected for stellar Lya (observed 20.88)
+HD55879,logNHI,20.9,0.15,0.12,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD55879,logNHI,20.88,0.096,0.078,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD55879,logNH2,18.9,,,2012ApJS..199....8G,0,upper limit; from compilation; original ref 1978ApJ...224..132B
+HD55879,RV,2.47,,,2003AN....324..219W,0,
+HD57061,logNHI,20.8,0.08,0.08,1994ApJS...93..211D,0,
+HD57061,logNHI,20.7,0.05,0.04,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD57061,logNHI,20.71,0.021,0.02,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD57061,logNH2,15.48,0.18,0.18,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD57061,logNH2,15.48,,,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD57061,RV,3.57,,,2003AN....324..219W,0,
+HD57061,Fstar,0.39,0.04,0.04,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD61827,RV,3.22,,,2003AN....324..219W,0,
+HD66194,RV,2.25,,,2003AN....324..219W,0,
+HD66811,logNHI,19.95,0.08,0.08,1994ApJS...93..211D,0,
+HD66811,logNHI,19.96,0.04,0.04,2009ApJ...700.1299J,0,original ref 2000ApJ...545..277S
+HD66811,logNHI,19.96,0.028,0.026,2012ApJS..199....8G,0,from compilation; original ref 2008A&A...481..381L
+HD66811,logNH2,14.45,0.05,0.05,2009ApJ...700.1299J,0,original ref 1976ApJ...204....1M
+HD66811,logNH2,14.447,,,2012ApJS..199....8G,0,from compilation; original ref 1978ApJ...224..132B
+HD66811,RV,5.01,,,2003AN....324..219W,0,
+HD66811,Fstar,0.32,0.02,0.02,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD68273,logNHI,19.74,0.06,0.06,1994ApJS...93..211D,0,D&S table 2: suspected stellar Lya contamination and/or uncertain stellar parameters
+HD68273,logNHI,19.71,0.04,0.04,2009ApJ...700.1299J,0,original ref 2000ApJ...545..277S
+HD68273,logNHI,19.71,0.028,0.026,2012ApJS..199....8G,0,from compilation; original ref 2008A&A...481..381L
+HD68273,logNH2,14.23,0.2,0.2,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD68273,logNH2,14.23,0.38,0.199,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD68273,Fstar,0.25,0.02,0.02,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD73882,logNHI,21.11,0.07,0.11,2009ApJ...700.1299J,0,original ref 1990ApJS...72..163F
+HD73882,logNHI,21.11,,,2012ApJS..199....8G,0,from compilation; original ref 2001ApJ...555..839R
+HD73882,logNHI,21.11,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD73882,logNH2,21.08,0.1,0.1,2009ApJ...700.1299J,0,original ref 2000ApJ...538L..65S
+HD73882,logNH2,21.11,0.098,0.08,2012ApJS..199....8G,0,from compilation; original ref 2005ApJ...633..649C
+HD73882,logNH2,21.13,,,2021ApJ...911...55S,0,
+HD73882,fH2,0.677,,,2021ApJ...911...55S,0,
+HD73882,RV,3.4,,,2003AN....324..219W,0,
+HD73882,RV,3.56,0.13,0.13,2004ApJ...616..912V,0,
+HD73882,RV,3.45,0.08,0.08,2007ApJ...663..320F,0,
+HD73882,Fstar,0.68,0.07,0.07,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD75309,logNHI,21.07,0.09,0.1,2009ApJ...700.1299J,0,Jenkins flag i: stellar Lya correction; upper bound set to observed upper bound (log g=3); original ref 2004ApJ...613.1037C
+HD75309,logNHI,21.079,0.079,0.067,2012ApJS..199....8G,0,from compilation; original ref 2001ApJ...562..394C
+HD75309,logNH2,20.2,0.12,0.12,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD75309,logNH2,20.204,0.163,0.118,2012ApJS..199....8G,0,from compilation; original ref 2001ApJ...562..394C
+HD75309,RV,3.53,0.4,0.4,2004ApJ...616..912V,0,
+HD75309,RV,3.39,0.2,0.2,2007ApJ...663..320F,0,
+HD75309,Fstar,0.63,0.04,0.04,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD75860,RV,3.44,,,2003AN....324..219W,0,
+HD79186,logNHI,21.18,0.1,0.09,2009ApJ...700.1299J,0,Jenkins flag e: N(HI) corrected for stellar Lya contamination (log g=3); original ref 2004ApJ...613.1037C
+HD79186,logNHI,21.2,0.112,0.089,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD79186,logNH2,20.72,0.09,0.09,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD79186,logNH2,20.72,0.113,0.089,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD79186,RV,3.21,0.56,0.56,2004ApJ...616..912V,0,
+HD79186,RV,3.21,0.76,0.76,2020A&A...641A..35S,0,
+HD79186,Fstar,0.69,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD80558,RV,3.35,,,2003AN....324..219W,0,
+HD81188,logNHI,20.48,0.148,0.11,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD81188,logNH2,17.7,,,2012ApJS..199....8G,0,upper limit; from compilation; original ref 1983ApJS...51..277B
+HD91824,logNHI,21.12,0.06,0.06,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD91824,logNHI,21.12,0.071,0.061,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD91824,logNHI,21.12,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD91824,logNH2,19.85,0.07,0.07,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD91824,logNH2,19.99,0.128,0.099,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...658..446B
+HD91824,logNH2,19.83,,,2021ApJ...911...55S,0,
+HD91824,fH2,0.204,,,2021ApJ...911...55S,0,inconsistent with tabulated logNH2/logNHI (2N2/(N1+2N2)=0.093)
+HD91824,RV,3.35,0.62,0.62,2004ApJ...616..912V,0,
+HD91824,RV,3.08,0.21,0.21,2007ApJ...663..320F,0,
+HD91824,Fstar,0.45,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD93030,logNHI,20.26,0.08,0.08,1994ApJS...93..211D,0,corrected for stellar Lya (observed 20.28)
+HD93030,logNHI,20.26,0.08,0.08,2009ApJ...700.1299J,0,original ref 1994ApJS...93..211D
+HD93030,logNHI,20.28,0.129,0.099,2012ApJS..199....8G,0,from compilation; original ref 2008A&A...481..381L
+HD93030,logNH2,15.02,0.12,0.24,2009ApJ...700.1299J,0,original ref 1992ApJS...83..261A
+HD93030,logNH2,17.653,,,2012ApJS..199....8G,0,upper limit; from compilation; original ref 1978ApJ...224..132B
+HD93030,RV,2.43,,,2003AN....324..219W,0,
+HD93030,Fstar,0.45,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD93205,logNHI,21.33,0.1,0.1,1994ApJS...93..211D,0,
+HD93205,logNHI,21.38,0.04,0.04,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD93205,logNHI,21.38,0.044,0.04,2012ApJS..199....8G,0,from compilation; original ref 2003ApJ...591.1000A
+HD93205,logNHI,21.36,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD93205,logNH2,19.78,0.08,0.07,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD93205,logNH2,19.75,,,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...688.1124S
+HD93205,logNH2,19.79,,,2021ApJ...911...55S,0,
+HD93205,fH2,0.051,,,2021ApJ...911...55S,0,
+HD93205,RV,3.82,,,2003AN....324..219W,0,
+HD93205,RV,3.25,0.24,0.24,2004ApJ...616..912V,0,
+HD93205,Fstar,0.4,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD93222,logNHI,21.4,0.07,0.06,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD93222,logNHI,21.4,0.069,0.06,2012ApJS..199....8G,0,from compilation; original ref 2003ApJ...591.1000A
+HD93222,logNHI,21.47,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD93222,logNH2,19.78,0.08,0.07,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD93222,logNH2,19.77,,,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...688.1124S
+HD93222,logNH2,19.77,,,2021ApJ...911...55S,0,
+HD93222,fH2,0.038,,,2021ApJ...911...55S,0,
+HD93222,RV,4.0,,,2003AN....324..219W,0,
+HD93222,RV,4.76,0.48,0.48,2004ApJ...616..912V,0,
+HD93222,RV,5.05,0.2,0.2,2007ApJ...663..320F,0,
+HD93222,Fstar,0.39,0.04,0.04,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD93843,logNHI,21.33,0.08,0.08,1994ApJS...93..211D,0,
+HD93843,logNHI,21.33,0.08,0.08,2009ApJ...700.1299J,0,original ref 1994ApJS...93..211D
+HD93843,logNHI,21.33,,,2012ApJS..199....8G,0,from compilation; original ref 2001ApJS..136..631S
+HD93843,logNHI,21.3,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD93843,logNH2,19.61,0.03,0.03,2009ApJ...700.1299J,0,original ref 
+HD93843,logNH2,19.61,0.137,0.104,2012ApJS..199....8G,0,from compilation; original ref 2010ApJ...708..334B
+HD93843,logNH2,19.61,,,2021ApJ...911...55S,0,
+HD93843,fH2,0.039,,,2021ApJ...911...55S,0,
+HD93843,RV,3.26,,,2003AN....324..219W,0,
+HD93843,RV,3.89,0.41,0.41,2004ApJ...616..912V,0,
+HD93843,Fstar,0.39,0.05,0.05,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD94493,logNHI,21.11,0.09,0.09,1994ApJS...93..211D,0,
+HD94493,logNHI,21.08,0.05,0.04,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD94493,logNHI,21.079,0.046,0.041,2012ApJS..199....8G,0,from compilation; original ref 2003ApJ...591.1000A
+HD94493,logNH2,20.15,0.07,0.05,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD94493,logNH2,20.12,,,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...688.1124S
+HD94493,RV,3.57,0.45,0.45,2004ApJ...616..912V,0,
+HD94493,Fstar,0.29,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD99953,logNHI,21.48,0.15,0.15,1994ApJS...93..211D,0,
+HD99953,logNHI,21.48,0.22,0.145,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD99953,RV,3.55,,,2003AN....324..219W,0,
+HD99953,RV,3.69,0.3,0.3,2004ApJ...616..912V,0,
+HD101065,RV,2.3,,,2003AN....324..219W,0,
+HD103779,logNHI,21.16,0.1,0.1,1994ApJS...93..211D,0,
+HD103779,logNHI,21.16,0.1,0.1,2009ApJ...700.1299J,0,original ref 1994ApJS...93..211D
+HD103779,logNHI,21.16,,,2012ApJS..199....8G,0,from compilation; original ref 2001ApJS..136..631S
+HD103779,logNHI,21.17,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD103779,logNH2,19.82,0.05,-0.95,2009ApJ...700.1299J,0,original ref 
+HD103779,logNH2,19.82,0.057,0.05,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...669..378J 2007ApJ...669..401J
+HD103779,logNH2,19.82,,,2021ApJ...911...55S,0,
+HD103779,fH2,0.082,,,2021ApJ...911...55S,0,
+HD103779,RV,3.29,0.43,0.43,2004ApJ...616..912V,0,
+HD103779,Fstar,0.43,0.06,0.06,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD104705,logNHI,21.11,0.07,0.07,1994ApJS...93..211D,0,
+HD104705,logNHI,21.1,0.1,0.08,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD104705,logNHI,21.15,0.07,0.06,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD104705,logNHI,21.15,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD104705,logNH2,20.08,0.04,0.03,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD104705,logNH2,19.94,0.07,0.06,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD104705,logNH2,19.99,,,2021ApJ...911...55S,0,
+HD104705,fH2,0.122,,,2021ApJ...911...55S,0,
+HD104705,RV,2.81,0.57,0.57,2004ApJ...616..912V,0,
+HD104705,RV,4.34,0.2,0.2,2007ApJ...663..320F,0,
+HD104705,Fstar,0.33,0.05,0.05,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD109399,logNHI,21.11,0.06,0.06,1994ApJS...93..211D,0,
+HD109399,logNHI,21.11,0.06,0.06,2009ApJ...700.1299J,0,original ref 1994ApJS...93..211D
+HD109399,logNHI,21.11,,,2012ApJS..199....8G,0,from compilation; original ref 2001ApJS..136..631S
+HD109399,logNH2,20.04,0.2,0.2,2009ApJ...700.1299J,0,original ref 2007ApJ...669..378J
+HD109399,logNH2,20.04,0.38,0.2,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...669..378J
+HD109399,RV,3.26,,,2003AN....324..219W,0,
+HD109399,Fstar,0.48,0.05,0.05,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD110432,logNHI,20.85,0.15,0.15,2009ApJ...700.1299J,0,original ref 2001ApJ...555..839R
+HD110432,logNHI,20.85,,,2012ApJS..199....8G,0,from compilation; original ref 2001ApJ...555..839R
+HD110432,logNH2,20.64,0.04,0.04,2009ApJ...700.1299J,0,original ref 2002ApJ...577..221R
+HD110432,logNH2,20.64,0.044,0.04,2012ApJS..199....8G,0,from compilation; original ref 2005ApJ...633..649C
+HD110432,Fstar,1.17,0.11,0.11,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD111934,RV,2.45,0.2,0.2,2004ApJ...616..912V,0,
+HD111934,Fstar,0.57,0.15,0.15,2009ApJ...700.1299J,0,synthetic F* (F*s; no observed N(H))
+HD112272,RV,3.09,0.09,0.09,2004ApJ...616..912V,0,
+HD113904,logNHI,21.15,0.1,0.1,1994ApJS...93..211D,0,
+HD113904,logNHI,21.08,0.1,0.08,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD113904,logNHI,21.15,0.132,0.101,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD113904,logNH2,19.83,0.11,0.11,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD113904,logNH2,19.83,0.143,0.108,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD113904,RV,3.63,,,2003AN....324..219W,0,
+HD114886,logNHI,21.34,0.06,0.06,2009ApJ...700.1299J,0,original ref 2008ApJ...687.1043C
+HD114886,logNHI,21.34,0.069,0.059,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD114886,logNH2,20.23,0.08,0.07,2009ApJ...700.1299J,0,original ref 2008ApJ...687.1043C
+HD114886,logNH2,20.23,0.084,0.071,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD114886,RV,2.9,,,2003AN....324..219W,0,
+HD114886,Fstar,0.87,0.31,0.31,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD116852,logNHI,20.96,0.08,0.08,1994ApJS...93..211D,0,
+HD116852,logNHI,20.96,0.09,0.09,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD116852,logNHI,20.98,0.069,0.059,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD116852,logNHI,20.96,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD116852,logNH2,19.79,0.11,0.11,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD116852,logNH2,19.78,,,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...688.1124S
+HD116852,logNH2,19.78,,,2021ApJ...911...55S,0,
+HD116852,fH2,0.117,,,2021ApJ...911...55S,0,
+HD116852,RV,2.42,0.37,0.37,2004ApJ...616..912V,0,
+HD116852,Fstar,0.36,0.04,0.04,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD122879,logNHI,21.26,0.12,0.12,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD122879,logNHI,21.26,0.167,0.12,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD122879,logNH2,20.24,0.09,0.09,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD122879,logNH2,20.31,0.097,0.079,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD122879,RV,3.29,,,2003AN....324..219W,0,
+HD122879,RV,3.15,0.3,0.3,2004ApJ...616..912V,0,
+HD122879,Fstar,0.55,0.04,0.04,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD124314,logNHI,21.34,0.1,0.1,1994ApJS...93..211D,0,
+HD124314,logNHI,21.41,0.1,0.08,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD124314,logNHI,21.39,0.069,0.059,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD124314,logNHI,21.41,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD124314,logNH2,20.52,0.06,0.05,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD124314,logNH2,20.4,0.084,0.07,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD124314,logNH2,20.47,,,2021ApJ...911...55S,0,
+HD124314,fH2,0.187,,,2021ApJ...911...55S,0,
+HD124314,RV,2.97,,,2003AN....324..219W,0,
+HD124314,Fstar,0.59,0.05,0.05,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD133518,RV,1.79,,,2003AN....324..219W,0,
+HD135591,logNHI,21.08,0.12,0.12,1994ApJS...93..211D,0,
+HD135591,logNHI,21.08,0.16,0.11,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD135591,logNHI,21.08,0.165,0.119,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD135591,logNH2,19.77,0.11,0.11,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD135591,logNH2,19.77,0.148,0.11,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD135591,RV,3.57,,,2003AN....324..219W,0,
+HD135591,Fstar,0.56,0.22,0.22,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD143275,logNHI,21.01,0.08,0.08,1994ApJS...93..211D,0,corrected for stellar Lya (observed 21.04)
+HD143275,logNHI,21.15,0.1,0.08,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD143275,logNHI,21.08,0.07,0.061,2012ApJS..199....8G,0,from compilation; original ref 2003ApJ...597..408C
+HD143275,logNH2,19.41,0.2,0.2,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD143275,logNH2,19.41,0.381,0.2,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD143275,RV,3.09,,,2003AN....324..219W,0,
+HD143275,Fstar,0.9,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD144217,logNHI,21.03,0.08,0.08,1994ApJS...93..211D,0,corrected for stellar Lya (observed 21.05)
+HD144217,logNHI,21.09,0.04,0.04,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD144217,logNHI,21.05,0.1,0.081,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD144217,logNH2,19.83,0.06,0.06,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD144217,logNH2,19.83,,,2012ApJS..199....8G,0,from compilation; original ref 1994ApJ...424..772F
+HD144217,Fstar,0.81,0.02,0.02,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD144470,logNHI,21.17,0.1,0.08,2009ApJ...700.1299J,0,Jenkins flag d: N(HI) corrected for stellar Lya contamination (log g=4); original ref 1978ApJ...224..132B
+HD144470,logNHI,21.18,0.099,0.081,2012ApJS..199....8G,0,from compilation; original ref 2003ApJ...597..408C
+HD144470,logNH2,20.05,0.11,0.11,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD144470,logNH2,20.05,0.071,0.061,2012ApJS..199....8G,0,from compilation; original ref 2003ApJ...597..408C
+HD144470,RV,3.35,,,2003AN....324..219W,0,
+HD144470,RV,3.37,0.29,0.29,2004ApJ...616..912V,0,
+HD144470,RV,3.71,0.3,0.3,2007ApJ...663..320F,0,
+HD144470,Fstar,0.81,0.04,0.04,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD145502,logNHI,21.2,0.12,0.12,1994ApJS...93..211D,0,corrected for stellar Lya (observed 21.26)
+HD145502,logNHI,21.07,0.3,0.17,2009ApJ...700.1299J,0,Jenkins flag d: N(HI) corrected for stellar Lya contamination (log g=4); original ref 1978ApJ...224..132B
+HD145502,logNHI,21.26,0.167,0.12,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD145502,logNH2,19.89,0.15,0.15,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD145502,logNH2,19.89,0.231,0.15,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD145502,Fstar,0.8,0.11,0.11,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD147165,logNHI,21.38,0.08,0.08,1994ApJS...93..211D,0,
+HD147165,logNHI,21.34,0.22,0.15,2009ApJ...700.1299J,0,Jenkins flag e: N(HI) corrected for stellar Lya contamination (log g=3); original ref 1978ApJ...224..132B
+HD147165,logNHI,21.38,0.097,0.079,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD147165,logNH2,19.79,0.15,0.15,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD147165,logNH2,19.79,0.069,0.06,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD147165,RV,3.22,,,2003AN....324..219W,0,
+HD147165,RV,3.86,0.52,0.52,2004ApJ...616..912V,0,
+HD147165,RV,3.6,0.14,0.14,2007ApJ...663..320F,0,
+HD147165,RV,3.6,0.29,0.29,2020A&A...641A..35S,0,
+HD147165,Fstar,0.76,0.06,0.06,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD147683,logNHI,21.2,0.26,0.15,2009ApJ...700.1299J,0,Jenkins flag d: N(HI) corrected for stellar Lya contamination (log g=4); original ref 2008ApJ...687.1043C
+HD147683,logNHI,21.41,0.098,0.08,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD147683,logNH2,20.68,0.12,0.12,2009ApJ...700.1299J,0,original ref 2008ApJ...687.1043C
+HD147683,logNH2,20.74,,,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...667.1002S
+HD147683,Fstar,0.56,0.47,0.47,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD147888,logNHI,21.69,0.22,0.11,2009ApJ...700.1299J,0,"Jenkins flag m: generic correction B3V-B5V, enlarged uncertainty; original ref 1985ApJ...294..599S"
+HD147888,logNHI,21.6,,,2012ApJS..199....8G,0,from compilation; original ref 2010MNRAS.404.1321W
+HD147888,logNH2,20.48,0.08,0.08,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD147888,logNH2,20.47,0.057,0.05,2012ApJS..199....8G,0,from compilation; original ref 2009ApJS..180..125R
+HD147888,RV,3.77,,,2003AN....324..219W,0,
+HD147888,RV,3.89,0.2,0.2,2004ApJ...616..912V,0,
+HD147888,RV,4.08,0.13,0.13,2007ApJ...663..320F,0,
+HD147888,RV,4.08,0.39,0.39,2020A&A...641A..35S,0,
+HD147888,Fstar,0.88,0.06,0.06,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD147889,logNHI,21.46,,,2012ApJS..199....8G,0,from compilation; original ref 1992ApJ...398...53P
+HD147889,logNH2,21.37,,,2012ApJS..199....8G,0,from compilation; original ref 1992ApJ...398...53P
+HD147889,RV,3.68,,,2003AN....324..219W,0,
+HD147889,RV,3.95,0.13,0.13,2004ApJ...616..912V,0,
+HD147889,RV,4.19,0.07,0.07,2007ApJ...663..320F,0,
+HD147889,RV,4.19,0.24,0.24,2020A&A...641A..35S,0,
+HD147933,logNHI,21.63,0.09,0.09,1994ApJS...93..211D,0,corrected for stellar Lya (observed 21.64)
+HD147933,logNHI,21.63,0.09,0.09,2009ApJ...700.1299J,0,Jenkins flag d: N(HI) corrected for stellar Lya contamination (log g=4); original ref 1994ApJS...93..211D
+HD147933,logNHI,21.64,0.113,0.09,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD147933,logNH2,20.57,0.15,0.15,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD147933,logNH2,20.57,,,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...667.1002S
+HD147933,RV,5.74,0.4,0.4,2004ApJ...616..912V,0,
+HD147933,RV,4.41,0.15,0.15,2007ApJ...663..320F,0,
+HD147933,RV,4.41,0.29,0.29,2020A&A...641A..35S,0,
+HD147933,Fstar,1.09,0.08,0.08,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD148184,logNHI,21.23,0.09,0.09,1994ApJS...93..211D,0,D&S table 2: suspected stellar Lya contamination and/or uncertain stellar parameters
+HD148184,logNHI,21.07,0.21,0.1,2009ApJ...700.1299J,0,Jenkins flag g: generic stellar Lya correction by spectral type; original ref 1978ApJ...224..132B
+HD148184,logNHI,21.13,,,2012ApJS..199....8G,0,from compilation; original ref 2010MNRAS.404.1321W
+HD148184,logNH2,20.63,0.18,0.18,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD148184,logNH2,20.63,,,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...667.1002S
+HD148184,Fstar,0.96,0.09,0.09,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD148605,logNHI,20.93,0.08,0.08,1994ApJS...93..211D,0,D&S table 2: suspected stellar Lya contamination and/or uncertain stellar parameters
+HD148605,logNHI,20.68,0.43,0.17,2009ApJ...700.1299J,0,Jenkins flag d: N(HI) corrected for stellar Lya contamination (log g=4); original ref 1978ApJ...224..132B
+HD148605,logNHI,20.95,0.098,0.08,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD148605,logNH2,18.74,0.18,0.18,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD148605,logNH2,18.74,0.309,0.179,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD148605,RV,3.18,,,2003AN....324..219W,0,
+HD148605,Fstar,0.53,0.39,0.39,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD148937,logNHI,21.6,0.1,0.1,1994ApJS...93..211D,0,
+HD148937,logNHI,21.6,0.126,0.097,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD148937,logNH2,20.71,,,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...667.1002S
+HD148937,RV,3.28,,,2003AN....324..219W,0,
+HD149038,logNHI,21.12,0.08,0.08,1994ApJS...93..211D,0,
+HD149038,logNHI,21.0,0.1,0.08,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD149038,logNHI,21.12,0.1,0.081,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD149038,logNH2,20.45,0.15,0.15,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD149038,logNH2,20.45,0.241,0.154,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD149038,RV,3.12,,,2003AN....324..219W,0,
+HD149038,RV,4.92,0.91,0.91,2004ApJ...616..912V,0,
+HD149038,RV,4.92,1.11,1.11,2020A&A...641A..35S,0,
+HD149038,Fstar,0.56,0.05,0.05,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD149404,logNHI,21.4,0.14,0.14,1994ApJS...93..211D,0,
+HD149404,logNHI,21.4,,,2012ApJS..199....8G,0,from compilation; original ref 2001ApJS..136..631S
+HD149404,logNH2,20.79,0.044,0.04,2012ApJS..199....8G,0,from compilation; original ref 2009ApJS..180..125R
+HD149404,RV,3.53,0.38,0.38,2004ApJ...616..912V,0,
+HD149757,logNHI,20.69,0.1,0.1,1994ApJS...93..211D,0,
+HD149757,logNHI,20.72,0.03,0.02,2009ApJ...700.1299J,0,velocity component only (v=-15 km/s); no whole-sightline value; original ref 1978ApJ...224..132B
+HD149757,logNHI,20.71,0.021,0.02,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD149757,logNH2,20.65,0.08,0.08,2009ApJ...700.1299J,0,velocity component only (v=-15 km/s); no whole-sightline value; original ref 1978ApJ...224..132B
+HD149757,logNH2,20.65,0.057,0.05,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD149757,RV,2.55,0.24,0.24,2004ApJ...616..912V,0,
+HD149757,RV,3.08,0.19,0.19,2007ApJ...663..320F,0,
+HD149757,RV,3.08,0.3,0.3,2020A&A...641A..35S,0,
+HD149757,Fstar,1.05,0.02,0.02,2009ApJ...700.1299J,0,observed F* (F*o); velocity component only (v=-15 km/s); no whole-sightline value
+HD151804,logNHI,21.12,0.14,0.14,1994ApJS...93..211D,0,
+HD151804,logNHI,21.08,0.16,0.11,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD151804,logNHI,21.12,0.207,0.14,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD151804,logNH2,20.26,0.11,0.11,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD151804,logNH2,20.26,0.146,0.109,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD151804,RV,3.77,,,2003AN....324..219W,0,
+HD151804,RV,4.33,0.3,0.3,2004ApJ...616..912V,0,
+HD151804,Fstar,0.57,0.08,0.08,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD152248,logNHI,21.27,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources); flagged * in table 4
+HD152248,logNH2,20.29,,,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...688.1124S
+HD152248,logNH2,20.29,,,2021ApJ...911...55S,0,
+HD152248,fH2,0.143,,,2021ApJ...911...55S,0,inconsistent with tabulated logNH2/logNHI (2N2/(N1+2N2)=0.173)
+HD152248,RV,3.68,0.26,0.26,2004ApJ...616..912V,0,
+HD152408,logNHI,21.27,0.1,0.1,1994ApJS...93..211D,0,
+HD152408,logNHI,21.27,0.129,0.1,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD152408,logNH2,20.38,,,2012ApJS..199....8G,0,from compilation; original ref 1994ApJ...424..772F
+HD152408,RV,3.81,,,2003AN....324..219W,0,
+HD152408,RV,4.17,0.33,0.33,2004ApJ...616..912V,0,
+HD152424,RV,3.28,0.15,0.15,2004ApJ...616..912V,0,
+HD153919,RV,3.87,0.22,0.22,2004ApJ...616..912V,0,
+HD154043,RV,3.3,,,2003AN....324..219W,0,
+HD154368,logNHI,21.0,0.05,0.02,2009ApJ...700.1299J,0,original ref 1996ApJ...465..245S
+HD154368,logNHI,21.0,0.051,0.045,2012ApJS..199....8G,0,from compilation; original ref 2002ApJ...577..221R
+HD154368,logNHI,21.0,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD154368,logNH2,21.16,0.07,0.07,2009ApJ...700.1299J,0,original ref 2002ApJ...577..221R
+HD154368,logNH2,21.16,0.082,0.069,2012ApJS..199....8G,0,from compilation; original ref 2002ApJ...577..221R
+HD154368,logNH2,21.17,,,2021ApJ...911...55S,0,
+HD154368,fH2,0.747,,,2021ApJ...911...55S,0,
+HD154368,RV,3.33,0.15,0.15,2004ApJ...616..912V,0,
+HD154368,Fstar,0.52,0.07,0.07,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD155806,logNHI,21.09,0.07,0.07,1994ApJS...93..211D,0,
+HD155806,logNHI,21.08,0.16,0.11,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD155806,logNHI,21.09,0.086,0.071,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD155806,logNH2,19.92,0.15,0.15,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD155806,logNH2,19.92,0.228,0.149,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD155806,Fstar,0.62,0.07,0.07,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD157246,logNHI,20.73,0.08,0.08,1994ApJS...93..211D,0,corrected for stellar Lya (observed 20.74)
+HD157246,logNHI,20.68,0.11,0.08,2009ApJ...700.1299J,0,Jenkins flag e: N(HI) corrected for stellar Lya contamination (log g=3); original ref 1978ApJ...224..132B
+HD157246,logNHI,20.71,0.07,0.06,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD157246,logNH2,19.23,0.23,0.23,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD157246,logNH2,19.24,0.188,0.131,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD157246,RV,2.82,,,2003AN....324..219W,0,
+HD157246,Fstar,0.46,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD158926,logNHI,19.79,0.12,0.12,1994ApJS...93..211D,0,D&S table 2: suspected stellar Lya contamination and/or uncertain stellar parameters
+HD158926,logNHI,19.23,0.03,0.03,2009ApJ...700.1299J,0,"Jenkins flag k: interstellar Lya measured at bottom of stellar line, accepted as published; original ref 1983ApJ...264..172Y"
+HD158926,logNHI,19.23,0.032,0.03,2012ApJS..199....8G,0,from compilation; original ref 2008A&A...481..381L
+HD158926,logNH2,12.7,0.19,0.2,2009ApJ...700.1299J,0,original ref 1983ApJ...264..172Y
+HD158926,logNH2,12.7,,2.903,2012ApJS..199....8G,0,linear error (4.0e+15) larger than value; from compilation; original ref 1983ApJ...264..172Y
+HD158926,Fstar,0.31,0.02,0.02,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD161056,logNHI,21.2,0.2,0.2,1994ApJS...93..211D,0,corrected for stellar Lya (observed 21.23)
+HD161056,logNHI,21.23,0.38,0.199,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD164073,RV,2.96,0.42,0.42,2004ApJ...616..912V,0,
+HD164073,RV,5.18,0.35,0.35,2007ApJ...663..320F,0,
+HD164353,logNHI,21.0,,,2012ApJS..199....8G,0,from compilation; original ref 1982ApJ...257..125F
+HD164353,logNH2,20.26,0.918,0.274,2012ApJS..199....8G,0,from compilation; original ref 1977ApJ...216..291S
+HD164740,logNHI,21.95,0.233,0.151,2012ApJS..199....8G,0,from compilation; original ref 1990ApJS...72..163F
+HD164740,logNH2,20.19,0.165,0.119,2012ApJS..199....8G,0,from compilation; original ref 2009ApJS..180..125R
+HD164740,RV,5.03,0.11,0.11,2004ApJ...616..912V,0,
+HD164740,RV,5.21,0.1,0.1,2007ApJ...663..320F,0,
+HD164906,logNHI,21.2,,,2012ApJS..199....8G,0,from compilation; original ref 2001ApJS..136..631S
+HD164906,logNH2,20.22,,,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...655..285S
+HD164906,RV,4.57,0.29,0.29,2004ApJ...616..912V,0,
+HD164906,RV,5.01,0.65,0.65,2020A&A...641A..35S,0,
+HD165319,RV,3.25,,,2003AN....324..219W,0,
+HD167264,logNHI,21.14,0.13,0.13,1994ApJS...93..211D,0,corrected for stellar Lya (observed 21.15)
+HD167264,logNHI,21.15,0.16,0.11,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD167264,logNHI,21.15,0.185,0.129,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD167264,logNH2,20.28,0.1,0.1,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD167264,logNH2,20.28,,,2012ApJS..199....8G,0,from compilation; original ref 1994ApJ...424..772F
+HD167264,RV,3.22,,,2003AN....324..219W,0,
+HD167264,RV,3.26,0.31,0.31,2004ApJ...616..912V,0,
+HD167264,Fstar,0.68,0.16,0.16,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD167838,RV,3.39,0.14,0.14,2004ApJ...616..912V,0,
+HD167971,logNHI,21.6,0.3,0.3,2009ApJ...700.1299J,0,original ref 2002ApJ...577..221R
+HD167971,logNHI,21.6,,0.302,2012ApJS..199....8G,0,from compilation; original ref 2002ApJ...577..221R
+HD167971,logNHI,21.6,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD167971,logNH2,20.85,0.12,0.12,2009ApJ...700.1299J,0,original ref 2002ApJ...577..221R
+HD167971,logNH2,20.85,0.171,0.122,2012ApJS..199....8G,0,from compilation; original ref 2002ApJ...577..221R
+HD167971,logNH2,20.87,,,2021ApJ...911...55S,0,
+HD167971,fH2,0.271,,,2021ApJ...911...55S,0,
+HD167971,RV,3.24,,,2003AN....324..219W,0,
+HD167971,RV,3.44,0.1,0.1,2004ApJ...616..912V,0,
+HD167971,Fstar,0.7,0.23,0.23,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD168076,logNHI,21.65,0.23,0.23,1994ApJS...93..211D,0,
+HD168076,logNHI,21.65,0.23,0.23,2009ApJ...700.1299J,0,original ref 1994ApJS...93..211D
+HD168076,logNHI,21.65,0.514,0.229,2012ApJS..199....8G,0,from compilation; original ref 2002ApJ...577..221R
+HD168076,logNHI,21.65,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD168076,logNH2,20.68,0.08,0.08,2009ApJ...700.1299J,0,original ref 2002ApJ...577..221R
+HD168076,logNH2,20.68,0.098,0.08,2012ApJS..199....8G,0,from compilation; original ref 2002ApJ...577..221R
+HD168076,logNH2,20.65,,,2021ApJ...911...55S,0,
+HD168076,fH2,0.167,,,2021ApJ...911...55S,0,
+HD168076,RV,3.46,,,2003AN....324..219W,0,
+HD168076,RV,3.47,0.12,0.12,2004ApJ...616..912V,0,
+HD168076,Fstar,0.68,0.17,0.17,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD169454,logNHI,19.95,,,2012ApJS..199....8G,0,lower limit; from compilation; original ref 1992ApJ...398...53P
+HD169454,logNH2,21.16,,,2012ApJS..199....8G,0,from compilation; original ref 1992ApJ...398...53P
+HD169454,RV,3.37,0.09,0.09,2004ApJ...616..912V,0,
+HD170740,logNHI,21.04,0.15,0.15,1994ApJS...93..211D,0,corrected for stellar Lya (observed 21.15)
+HD170740,logNHI,21.03,0.25,0.19,2009ApJ...700.1299J,0,Jenkins flag d: N(HI) corrected for stellar Lya contamination (log g=4); original ref 1994ApJS...93..211D
+HD170740,logNHI,21.15,0.23,0.149,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD170740,logNH2,20.86,0.08,0.08,2009ApJ...700.1299J,0,original ref 2002ApJ...577..221R
+HD170740,logNH2,20.86,0.101,0.082,2012ApJS..199....8G,0,from compilation; original ref 2002ApJ...577..221R
+HD170740,RV,3.01,,,2003AN....324..219W,0,
+HD170740,RV,3.01,0.49,0.49,2004ApJ...616..912V,0,
+HD170740,RV,2.91,0.14,0.14,2007ApJ...663..320F,0,
+HD170740,RV,2.91,0.26,0.26,2020A&A...641A..35S,0,
+HD170740,Fstar,1.02,0.11,0.11,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD170938,RV,3.34,,,2003AN....324..219W,0,
+HD172694,RV,5.04,,,2003AN....324..219W,0,
+HD179406,logNHI,21.23,0.231,0.15,2012ApJS..199....8G,0,from compilation; original ref 1992ApJ...392..571H
+HD179406,logNHI,21.23,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD179406,logNH2,20.62,0.05,0.03,2009ApJ...700.1299J,0,original ref 
+HD179406,logNH2,20.73,0.084,0.07,2012ApJS..199....8G,0,from compilation; original ref 2009ApJS..180..125R
+HD179406,logNH2,20.62,,,2021ApJ...911...55S,0,
+HD179406,fH2,0.329,,,2021ApJ...911...55S,0,
+HD179406,RV,2.73,0.25,0.25,2004ApJ...616..912V,0,
+HD179406,RV,2.88,0.2,0.2,2007ApJ...663..320F,0,
+HD179406,Fstar,0.14,0.08,0.08,2009ApJ...700.1299J,0,synthetic F* (F*s; no observed N(H))
+HD184915,logNHI,20.84,0.08,0.08,1994ApJS...93..211D,0,corrected for stellar Lya (observed 20.85)
+HD184915,logNHI,20.85,0.08,0.08,2009ApJ...700.1299J,0,original ref 1994ApJS...93..211D
+HD184915,logNHI,20.85,0.096,0.078,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD184915,logNH2,20.31,0.15,0.15,2009ApJ...700.1299J,0,original ref 1978ApJ...224..132B
+HD184915,logNH2,20.31,0.23,0.15,2012ApJS..199....8G,0,from compilation; original ref 1986ApJ...301..355J
+HD184915,RV,3.07,,,2003AN....324..219W,0,
+HD184915,Fstar,0.88,0.05,0.05,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD185418,logNHI,21.19,0.09,0.09,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD185418,logNHI,21.19,0.115,0.091,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD185418,logNHI,21.19,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD185418,logNH2,20.71,0.12,0.12,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD185418,logNH2,20.79,0.13,0.1,2012ApJS..199....8G,0,from compilation; original ref 2007ApJ...658..446B
+HD185418,logNH2,20.71,,,2021ApJ...911...55S,0,
+HD185418,fH2,0.398,,,2021ApJ...911...55S,0,
+HD185418,RV,2.54,0.2,0.2,2004ApJ...616..912V,0,
+HD185418,RV,2.48,0.13,0.13,2007ApJ...663..320F,0,
+HD185418,RV,2.67,0.41,0.41,2020A&A...641A..35S,0,
+HD185418,Fstar,0.79,0.03,0.03,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
+HD185859,logNHI,21.23,0.12,0.12,1994ApJS...93..211D,0,
+HD185859,logNHI,21.23,0.166,0.12,2012ApJS..199....8G,0,from compilation; original ref 1994ApJS...93..211D
+HD185859,RV,2.84,,,2003AN....324..219W,0,
+HD185859,RV,2.74,0.13,0.13,2004ApJ...616..912V,0,
+HD185859,RV,2.74,0.33,0.33,2020A&A...641A..35S,0,
+HD186745,RV,3.1,,,2003AN....324..219W,0,
+HD186841,RV,2.89,,,2003AN....324..219W,0,
+HD203532,logNHI,20.22,,0.75,2009ApJ...700.1299J,0,no lower bound tabulated (upper bound only); Jenkins flag d: N(HI) corrected for stellar Lya contamination (log g=4); original ref 2004ApJ...613.1037C
+HD203532,logNHI,21.27,0.114,0.09,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD203532,logNH2,20.64,0.08,0.08,2009ApJ...700.1299J,0,original ref 2004ApJ...613.1037C
+HD203532,logNH2,20.64,0.098,0.08,2012ApJS..199....8G,0,from compilation; original ref 2004ApJ...613.1037C
+HD203532,RV,3.1,,,2003AN....324..219W,0,
+HD203532,RV,3.37,0.24,0.24,2004ApJ...616..912V,0,
+HD203532,RV,2.96,0.18,0.18,2007ApJ...663..320F,0,
+HD203532,RV,2.96,0.3,0.3,2020A&A...641A..35S,0,
+HD203532,Fstar,1.14,0.09,0.09,2009ApJ...700.1299J,0,synthetic F* (F*s; no observed N(H))
+HD210121,logNHI,20.63,0.238,0.153,2012ApJS..199....8G,0,from compilation; original ref 1992ApJ...393..193W
+HD210121,logNH2,20.86,,,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1075S
+HD210121,RV,2.42,0.29,0.29,2004ApJ...616..912V,0,
+HD210121,RV,2.01,0.15,0.15,2007ApJ...663..320F,0,
+HD210121,RV,2.42,0.49,0.49,2020A&A...641A..35S,0,
+HD303308,logNHI,21.45,0.09,0.09,1994ApJS...93..211D,0,
+HD303308,logNHI,21.41,0.08,0.07,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD303308,logNHI,21.41,0.069,0.06,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
+HD303308,logNHI,21.41,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD303308,logNH2,20.34,0.08,0.07,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
+HD303308,logNH2,20.24,,,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...688.1124S
+HD303308,logNH2,20.23,,,2021ApJ...911...55S,0,
+HD303308,fH2,0.117,,,2021ApJ...911...55S,0,
+HD303308,RV,3.02,0.21,0.21,2004ApJ...616..912V,0,
+HD303308,Fstar,0.38,0.04,0.04,2009ApJ...700.1299J,0,observed F* (F*o); whole sightline
