@@ -1,5 +1,4 @@
-numpy
-astropy
-lmfit
-sphinx_astropy
-specutils
+# Packages needed to build the documentation (the package itself is installed by .readthedocs.yaml)
+sphinx
+sphinx-rtd-theme
+sphinx-automodapi
