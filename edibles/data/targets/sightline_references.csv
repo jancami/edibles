@@ -1,0 +1,9 @@
+reference,bibcode,short,note
+2012ApJS..199....8G,2012ApJS..199....8G,Gudennavar et al. (2012),compilation (VizieR J/ApJS/199/8 table2 = last published values); original reference given in note
+2009ApJ...700.1299J,2009ApJ...700.1299J,Jenkins (2009),"VizieR J/ApJ/700/1299 tables 2 (N(HI), N(H2)) and 5 (F*)"
+1994ApJS...93..211D,1994ApJS...93..211D,Diplas & Savage (1994),VizieR J/ApJS/93/211 tables 1 and 2; IUE Lya
+2021ApJ...911...55S,2021ApJ...911...55S,Shull et al. (2021),VizieR J/ApJ/911/55 table 4 (FUSE); no uncertainties tabulated
+2007ApJ...663..320F,2007ApJ...663..320F,Fitzpatrick & Massa (2007),VizieR J/ApJ/663/320 table stars
+2004ApJ...616..912V,2004ApJ...616..912V,Valencic et al. (2004),local copy ../sightline_data/Valencic2004_datafile4.txt
+2003AN....324..219W,2003AN....324..219W,Wegner (2003),"values from ../sightline_data/Formatted_RV.csv (reference_id 5); no uncertainties; bibcode built from the standard pattern (AN 324, 219)"
+2020A&A...641A..35S,2020A&A...641A..35S,Siebenmorgen et al. (2020),VizieR J/A+A/641/A35 table A1 (Dark dust I)

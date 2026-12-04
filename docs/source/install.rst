@@ -5,128 +5,88 @@ Getting Started
 Requirements
 ============
 
-EDIBLES has the following strict requirements:
+EDIBLES needs Python 3.9 or later (we use 3.11) and the following packages, which
+``pip`` installs automatically:
 
-* `Python <https://www.python.org/>`_
-
-* `Numpy <https://numpy.org/>`_
-
-* `Astropy <https://www.astropy.org>`_ 4.0 or later
-
+* `NumPy <https://numpy.org/>`_
+* `SciPy <https://scipy.org/>`_
+* `Astropy <https://www.astropy.org>`_
 * `Matplotlib <https://matplotlib.org/>`_
-
 * `Pandas <https://pandas.pydata.org/>`_
-
 * `lmfit <https://pypi.org/project/lmfit/>`_
-
 * `specutils <https://pypi.org/project/specutils/>`_
+* `PyQt5 <https://pypi.org/project/PyQt5/>`_ (only for the GUI tools)
 
-EDIBLES also optionally depends on other packages for some features:
-
-* `Scipy <https://www.scipy.org/>`_ 0.19 or later:  To power a variety of features in several
-  modules (strongly recommended).
-
-* `pytz <https://pypi.org/project/pytz/>`_ .
-
-* `six <https://pypi.org/project/six/>`_ .
-
-* `cycler <https://pypi.org/project/Cycler/>`_ .
-
-* `pyparsing <https://pypi.org/project/pyparsing/>`_ .
-
-
-
-EDIBLES depends on `pytest-astropy
-<https://github.com/astropy/pytest-astropy>`_ (0.4 or later) to run
-the test suite.
-
-EDIBLES depends on `sphinx-astropy
-<https://github.com/astropy/sphinx-astropy>`_ (0.4 or later) to build
-the documentation.
+To build this documentation you also need ``sphinx``, ``sphinx-rtd-theme`` and
+``sphinx-automodapi`` (see ``docs/requirements.txt``).
 
 Installation
 ============
 
-Note: The following assumes a Linux system, and a bash shell.
+We recommend a separate environment, for example with conda::
 
+    conda create -n edibles python=3.11
+    conda activate edibles
 
-Basic Python Directory Setup
-----------------------------
-
-
-The first step should be to create a folder somewhere on your computer that all of your python scripts will be kept (not just this project). As an example, you could choose /home/python.
-
-The next step is to add some environment variables to your system. This can be done by modifying the hidden file .bashrc in your home directory.
-
-The syntax to create the example variable ``VARIABLE`` is as follows::
-
-    VARIABLE='/path/to/folder'
-    export VARIABLE
-
-There are two environment variables required to install and use the EDIBLES package:
-
-- EDIBLES_DATADIR
-- EDIBLES_DATARELEASE
-
-They are here to tell the edibles package where your data is, and your data version.
-
-Once completed, your .bashrc file should look something like this::
-
-    EDIBLES_DATADIR='/data/DR5'
-    export EDIBLES_DATADIR
-
-    EDIBLES_DATARELEASE='DR5'
-    export EDIBLES_DATARELEASE
-
-
-Windows
-^^^^^^^
-
-To add an environment variable permanently in Windows:
-
-1. Launch "Control Panel"
-2. Select "System and Security > System"
-3. Open "Advanced system settings"
-4. Choose "System Variables"
-5. To add environmental variables:
-
-   - Choose "New"
-   - Enter the variable "Name" and "Value"
-   - for EDIBLES_DATADIR add C:\\Users\\Username\\Edibles\\DR5\\
-   - for EDIBLES_DATARELEASE add DR5
-
-6. Click "Edit" to modify an existing environment variable
-
-Installation of the EDIBLES Package
------------------------------------
-
-There are two methods to actually install the package, and the one you choose should depend on how you will use this package.
-
-For people that want to install and use the EDIBLES package code, you can install the package as you normally would using pip::
+Then clone the repository and install the package. If you only want to use the
+code::
 
     git clone https://github.com/jancami/edibles.git
     cd edibles
     pip install .
 
-This will install edibles alongside your other Python packages.
+If you plan to change the code, install it in developer ("editable") mode, so that
+your changes take effect without reinstalling::
 
-If you plan to develop the package, you should use the developer mode of pip installation::
-
-    git clone https://github.com/jancami/edibles.git
-    cd edibles
     pip install -e .
 
+The `examples <https://github.com/jancami/edibles/blob/master/examples/>`_ folder
+contains basic and advanced usage examples.
 
-Your edibles Python package is now setup, and you are ready for some science!
+Getting the data
+================
 
+The EDIBLES spectra are not part of the package. Members of the EDIBLES team can get
+the current data release (DR5) from the shared Dropbox folder
+``EDIBLES/DATA_RELEASES/DR5``; see :doc:`datarelease` for its contents. The raw data
+of ESO programme 194.C-0833 are public in the
+`ESO Science Archive <https://archive.eso.org>`_.
 
-Examples
-========
+Environment variables
+=====================
 
-After cloning the repo, the `examples <https://github.com/jancami/edibles/blob/master/examples/>`_ folder contains basic and advanced usage examples.
+Two environment variables tell the package where the data are and which data release
+they are. Set both.
 
+``EDIBLES_DATADIR``
+    The root folder of the data release, i.e. the folder that contains
+    ``combined/``, ``orders/`` and ``tell_corr/`` for DR5. File names returned by the
+    oracle are relative to this folder.
 
+``EDIBLES_DATARELEASE``
+    ``DR5`` (the default) or an older release (``DR4``, ``DR3``). DR5 and DR4 files
+    have a different format; the code reads both.
 
+``EDIBLES_PYTHONDIR`` (optional)
+    The folder that contains the ``edibles`` package. Only needed in special set-ups;
+    by default the installed package is used.
 
+bash or zsh (``~/.bashrc`` or ``~/.zshrc``)::
 
-.. _github: https://github.com/jancami/edibles
+    export EDIBLES_DATADIR=~/Dropbox/EDIBLES/DATA_RELEASES/DR5/
+    export EDIBLES_DATARELEASE=DR5
+
+csh or tcsh (``~/.cshrc``)::
+
+    setenv EDIBLES_DATADIR ~/Dropbox/EDIBLES/DATA_RELEASES/DR5/
+    setenv EDIBLES_DATARELEASE DR5
+
+Windows: open "Control Panel > System and Security > System > Advanced system
+settings > Environment Variables", choose "New" and add both variables (for example
+``EDIBLES_DATADIR`` = ``C:\Users\<you>\Dropbox\EDIBLES\DATA_RELEASES\DR5\``).
+
+Open a new terminal afterwards, and check with::
+
+    python -c "import edibles; print(edibles.DATADIR, edibles.DATARELEASE)"
+
+You are now ready for some science: see :doc:`spectra`.

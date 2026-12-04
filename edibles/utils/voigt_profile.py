@@ -352,8 +352,7 @@ def multi_voigt_absorption_line( **params_list):
         n_step: the number of steps to sample the Voigt profile (default: 25). 
         debug:   Boolean: print debug info while running or not. 
     Returns:
-    np.array
-        Model array with normalized Voigt profiles corresponding to the specified parameters. 
+        np.array: Model array with normalized Voigt profiles corresponding to the specified parameters.
     """
 
     # We should probably do parameter checking and set some defaults when parameters are missing, or 
