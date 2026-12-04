@@ -75,7 +75,15 @@ in this order (agreed 2026-11-28):
 7. The 2020 EDIBLES target spreadsheet (last resort)
 
 Composite or peculiar stars are chosen by hand (`HAND_CHOICES`): γ Vel, θ Mus,
-Przybylski's star, HD 157978, HD 114886, β¹ Sco.
+Przybylski's star, HD 157978, β¹ Sco. After a visual check of the 437 nm spectra
+against classification standards (`projects/dr5_paper/plot_sptype_spectra.py`,
+2026-12-04), six more are set by hand: HD 61827 (B3Iab:), HD 185859 (B0.5Ia),
+HD 179406 (B3V), HD 161056 (B1.5V), HD 40111 (B1Ib), HD 171957 (B9IV). Three rows
+that the compilation had missed were added by hand: GOSSS for HD 114886 (O9III) and
+HD 124314 (A component, O6IV(n)((f))), and Terrell+ 2007 for VV Ori (HD 36695,
+B1V+B4.5V).
+Current counts: GOSSS 37, IACOB 14, Dark Dust 14, classic 15, SIMBAD-adopted 17,
+Houk 14, spreadsheet 2, hand choice 11.
 Range: O3.5 to B9.5 for 118 targets, plus 3 Wolf–Rayet systems (γ Vel, θ Mus, AG Car),
 ο Sco (A5 II), HD 157978 (A1+A2+G0 composite) and HD 101065 (F8/G0p).
 
@@ -105,7 +113,8 @@ fH2 78, Fstar 63 (of 124).
 
 Known issues and open questions:
 
-* **HD 61827**: Houk gives O8/9(Ib), other sources B3 Iab; check.
+* **HD 61827**: now B3Iab:, but its computed E(B−V) = 0.78 used the old O8/9 type
+  (about 0.15–0.2 too high). The computed E(B−V) should be redone with the preferred types.
 * **E(B−V) missing** for 12 targets: HD 110432, HD 144217, HD 147932, HD 148184,
   HD 149757 (ζ Oph), HD 150136, HD 161056, HD 23466, HD 54239, HD 63804, HD 68273,
   HD 94910 (AG Car).
