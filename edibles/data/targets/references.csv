@@ -253,3 +253,4 @@ EDIBLES_fH2_computed,,computed here from the preferred N(HI) and N(H2),f(H2) = 2
 EDIBLES_targets2020_EDIBLES,,"EDIBLES target spreadsheet (2020), 'Sp.Type (EDIBLES)'",Original source of each value not recorded.
 EDIBLES_targets2020_MK,,"EDIBLES target spreadsheet (2020), 'Sp.Type (MK)'",Original source of each value not recorded.
 SIMBAD_adopted,,SIMBAD adopted spectral type,Duplicates one of the mesSpT entries; kept to show SIMBAD's choice.
+2007MNRAS.374..530T,2007MNRAS.374..530T,Terrell et al. 2007 (VV Ori),added by hand

@@ -637,7 +637,7 @@ HD36486,SpType,O9.5II,,,1975MmRAS..79..131H,0,
 HD36486,SpType,O8,,,1975MmRAS..79..131H,0,
 HD36486,SpType,B0,,,1993yCat.3135....0C,0,
 HD36486,SpType,O9.5IINwk,,,2025A&A...693L..10M,0,
-HD36695,SpType,B9IV/V,,,1999MSS...C05....0H,1,preferred: Houk (rule)
+HD36695,SpType,B9IV/V,,,1999MSS...C05....0H,0,
 HD36695,SpType,B1 V,,,EDIBLES_targets2020_EDIBLES,0,
 HD36695,SpType,B1 V,,,EDIBLES_targets2020_MK,0,
 HD36695,SpType,B1V+B4.5V,,,SIMBAD_adopted,0,SIMBAD cites 2007MNRAS.374..530T
@@ -891,7 +891,7 @@ HD39680,SpType,O6V:[n]pevar,,,SIMBAD_adopted,0,SIMBAD cites 2020A&A...639A..81B
 HD39680,SpType,B,,,1993yCat.3135....0C,0,
 HD39680,SpType,O6V:[n]pevar,,,2020A&A...639A..81B,0,
 HD39680,SpType,OB,,,1965LS....C06....0N,0,
-HD40111,SpType,B1Ia,,,2023A&A...676A.132S,1,preferred: Dark Dust (rule)
+HD40111,SpType,B1Ia,,,2023A&A...676A.132S,0,
 HD40111,SpType,B1 Ib,,,EDIBLES_targets2020_EDIBLES,0,
 HD40111,SpType,B1 Ib,,,EDIBLES_targets2020_MK,0,
 HD40111,SpType,B1Ia,,,SIMBAD_adopted,0,SIMBAD cites 2023A&A...676A.132S
@@ -908,7 +908,7 @@ HD40111,SpType,B1Ib,,,1958IzKry..20..156K,0,
 HD40111,SpType,B1Ib,,,1958PASP...70..561K,0,
 HD40111,SpType,B1Ib,,,1960ApJ...132..361H,0,
 HD40111,SpType,B1Ib,,,1960BAN....15..255B,0,
-HD40111,SpType,B1Ib,,,1968ApJS...17..371L,0,
+HD40111,SpType,B1Ib,,,1968ApJS...17..371L,1,preferred: hand choice (139 Tau: metal lines weaker than the B1 Ia standard (Dark Dust gives Ia))
 HD40111,SpType,B0/1II/III,,,1979RA......9..479C,0,
 HD40111,SpType,OB+,,,1965LS....C05....0H,0,
 HD40111,SpType,B2,,,1993yCat.3135....0C,0,
@@ -1104,12 +1104,12 @@ HD57061,SpType,O9III,,,1953ApJ...118..511K,0,
 HD57061,SpType,O9III,,,1953ApJ...118..370J,0,
 HD57061,SpType,O9III,,,1953ApJ...118...92M,0,
 HD57061,SpType,O9V,,,1950ApJ...112..240J,0,
-HD61827,SpType,O8/9(Ib),,,1982MSS...C03....0H,1,preferred: Houk (rule)
+HD61827,SpType,O8/9(Ib),,,1982MSS...C03....0H,0,
 HD61827,SpType,B3 Iab,,,EDIBLES_targets2020_EDIBLES,0,
 HD61827,SpType,O8 V,,,EDIBLES_targets2020_MK,0,
 HD61827,SpType,O8/9(Ib),,,SIMBAD_adopted,0,SIMBAD cites 1982MSS...C03....0H
 HD61827,SpType,O8:,,,1956ApJ...124...43V,0,
-HD61827,SpType,B3Iab:,,,1976AJ.....81..225M,0,
+HD61827,SpType,B3Iab:,,,1976AJ.....81..225M,1,"preferred: hand choice (no He II, Si II and Mg II present: mid-B supergiant, not O8/9 (Houk))"
 HD61827,SpType,OB+,,,1971PW&SO...1a...1S,0,
 HD61827,SpType,Oe5,,,1993yCat.3135....0C,0,
 HD63804,SpType,B9.5Ia+(e),,,1977ApJS...35..111G,1,preferred: classic OB (rule)
@@ -1410,7 +1410,7 @@ HD113904,SpType,WC+O9.5/B0Iab,,,1975MSS...C01....0H,0,
 HD113904,SpType,WCe,,,1971PW&SO...1a...1S,0,
 HD113904,SpType,Oap,,,1993yCat.3135....0C,0,
 HD113904,SpType,W,,,1976A&AS...23..283L,0,
-HD114886,SpType,O9-B0V,,,2019AJ....158...46B,1,preferred: hand choice (binary; modern classification)
+HD114886,SpType,O9-B0V,,,2019AJ....158...46B,0,
 HD114886,SpType,O9 III+O9.5 III,,,EDIBLES_targets2020_EDIBLES,0,
 HD114886,SpType,B1/B2 Ib/II,,,EDIBLES_targets2020_MK,0,
 HD114886,SpType,O9-B0V,,,SIMBAD_adopted,0,SIMBAD cites 2019AJ....158...46B
@@ -1443,7 +1443,7 @@ HD122879,SpType,O9.5Ia,,,1969MNRAS.144...31B,0,
 HD122879,SpType,B0Ia,,,1975MSS...C01....0H,0,
 HD122879,SpType,OB,,,1971PW&SO...1a...1S,0,
 HD122879,SpType,B0,,,1993yCat.3135....0C,0,
-HD124314,SpType,O7,,,1975MSS...C01....0H,1,preferred: Houk (rule)
+HD124314,SpType,O7,,,1975MSS...C01....0H,0,
 HD124314,SpType,O6 IV(n)((f)),,,EDIBLES_targets2020_EDIBLES,0,
 HD124314,SpType,O6 V,,,EDIBLES_targets2020_MK,0,
 HD124314,SpType,O6V(n)((f)),,,SIMBAD_adopted,0,SIMBAD cites 1973AJ.....78.1067W
@@ -1941,9 +1941,9 @@ HD158926,SpType,B2IV,,,1943MKAtl.C......0M,0,
 HD158926,SpType,B2IV,,,1950MNRAS.110...15G,0,
 HD158926,SpType,B2 V SB,,,1953ApJ...118..511K,0,
 HD158926,SpType,B2IV,,,1953ApJ...118..529O,0,
-HD161056,SpType,B3II/III,,,1999MSS...C05....0H,1,preferred: Houk (rule)
+HD161056,SpType,B3II/III,,,1999MSS...C05....0H,0,
 HD161056,SpType,B3II/III,,,SIMBAD_adopted,0,SIMBAD cites 1999MSS...C05....0H
-HD161056,SpType,B1.5V,,,1968ApJS...17..371L,0,
+HD161056,SpType,B1.5V,,,1968ApJS...17..371L,1,"preferred: hand choice (broad lines, strong He I: early-B dwarf, not B3 II/III (Houk))"
 HD161056,SpType,B5 . N:,,,1956ApJ...124...43V,0,
 HD161056,SpType,B3Vn,,,1957MNRAS.117..449D,0,
 HD161056,SpType,OB-,,,1963LS....C04....0N,0,
@@ -2138,11 +2138,11 @@ HD170938,SpType,B1Ia,,,1941ApJ....94..353O,0,
 HD170938,SpType,B1Ia,,,1955ApJS....2...41M,0,
 HD170938,SpType,OB+,,,1971PW&SO...1a...1S,0,
 HD170938,SpType,B0,,,1993yCat.3135....0C,0,
-HD171957,SpType,B8II/III,,,1988MSS...C04....0H,1,preferred: Houk (rule)
+HD171957,SpType,B8II/III,,,1988MSS...C04....0H,0,
 HD171957,SpType,B9 IV,,,EDIBLES_targets2020_EDIBLES,0,
 HD171957,SpType,B8 II/III,,,EDIBLES_targets2020_MK,0,
 HD171957,SpType,B8II/III,,,SIMBAD_adopted,0,SIMBAD cites 1988MSS...C04....0H
-HD171957,SpType,B9IV,,,1969AJ.....74..375C,0,
+HD171957,SpType,B9IV,,,1969AJ.....74..375C,1,preferred: hand choice (broad Balmer wings: not class II/III (Houk))
 HD171957,SpType,B8III,,,1970MmRAS..72..233H,0,
 HD171957,SpType,B9,,,1993yCat.3135....0C,0,
 HD172694,SpType,B1:Vne,,,1968PASP...80..197G,1,preferred: source adopted by SIMBAD (rule)
@@ -2155,7 +2155,7 @@ HD172694,SpType,B3,,,1993yCat.3135....0C,0,
 HD172694,SpType,B3e,,,1943ApJ....97..300N,0,
 HD172694,SpType,Be,,,1925ApJ....61..389M,0,
 HD172694,SpType,Be,,,1973AJ.....78..687B,0,
-HD179406,SpType,B2/3II,,,1999MSS...C05....0H,1,preferred: Houk (rule)
+HD179406,SpType,B2/3II,,,1999MSS...C05....0H,0,
 HD179406,SpType,B2/3II,,,SIMBAD_adopted,0,SIMBAD cites 1999MSS...C05....0H
 HD179406,SpType,B3V,,,2012AJ....144..130B,0,
 HD179406,SpType,B3IVvar,,,1955ApJ...121..118H,0,
@@ -2163,7 +2163,7 @@ HD179406,SpType,B3IVvar,,,1956ApJ...123..440S,0,
 HD179406,SpType,B3n,,,1956ApJ...124...43V,0,
 HD179406,SpType,B3IVvar,,,1959MtSOM...3....1B,0,
 HD179406,SpType,B3IVvar,,,1962MtSOM...4....1B,0,
-HD179406,SpType,B3V,,,1968ApJS...17..371L,0,
+HD179406,SpType,B3V,,,1968ApJS...17..371L,1,"preferred: hand choice (20 Aql: dwarf spectrum, not class II (Houk))"
 HD179406,SpType,B3,,,1993yCat.3135....0C,0,
 HD180554,SpType,B4IV,,,2024A&A...690A.176N,1,preferred: IACOB (rule)
 HD180554,SpType,---,,,EDIBLES_targets2020_EDIBLES,0,
@@ -2233,11 +2233,11 @@ HD185418,SpType,B3,,,1993yCat.3135....0C,0,
 HD185418,SpType,B0.5V,,,2020A&A...641A..35S,0,
 HD185418,SpType,B0.5V,,,1956ApJS....2..389H,0,
 HD185418,SpType,B0.5V,,,1955ApJS....2...41M,0,
-HD185859,SpType,B3I+,,,2020A&A...641A..35S,1,preferred: Dark Dust (rule)
+HD185859,SpType,B3I+,,,2020A&A...641A..35S,0,
 HD185859,SpType,B0.5 Ia,,,EDIBLES_targets2020_EDIBLES,0,
 HD185859,SpType,B0.5 Iae,,,EDIBLES_targets2020_MK,0,
 HD185859,SpType,B3I+,,,SIMBAD_adopted,0,SIMBAD cites 2020A&A...641A..35S
-HD185859,SpType,B0.5Ia,,,1968ApJS...17..371L,0,
+HD185859,SpType,B0.5Ia,,,1968ApJS...17..371L,1,"preferred: hand choice (Si IV and strong Si III/O II: B0.5 Ia, not B3 (Dark Dust))"
 HD185859,SpType,B0,,,1993yCat.3135....0C,0,
 HD185859,SpType,B0.5Ib,,,1951ApJ...114..241H,0,
 HD185859,SpType,B0.5Ia,,,1955ApJS....2...41M,0,
@@ -2769,3 +2769,6 @@ HD303308,logNHI,21.45,0.09,0.09,1994ApJS...93..211D,1,
 HD303308,logNHI,21.41,0.08,0.07,2009ApJ...700.1299J,0,original ref 2003ApJ...591.1000A
 HD303308,logNHI,21.41,0.069,0.06,2012ApJS..199....8G,0,from compilation; original ref 2008ApJ...687.1043C
 HD303308,logNHI,21.41,,,2021ApJ...911...55S,0,adopted N(HI) (see table 2 for sources)
+HD124314,SpType,O6IV(n)((f)),,,2014ApJS..211...10S,1,preferred: GOSSS (rule)
+HD114886,SpType,O9III,,,2014ApJS..211...10S,1,preferred: GOSSS (rule)
+HD36695,SpType,B1V+B4.5V,,,2007MNRAS.374..530T,1,preferred: source adopted by SIMBAD (rule)

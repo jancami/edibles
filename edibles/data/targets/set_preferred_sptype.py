@@ -42,9 +42,25 @@ HAND_CHOICES = {
     "HD113904": ("WC6(+O9.5/B0Iab)", "1981SSRv...28..227V", "tet Mus, WR binary (van der Hucht catalogue)"),
     "HD101065": ("F8/G0p", "1961Nat...189..739P", "Przybylski's star, roAp"),
     "HD157978": ("A1IVs+A2Vs+G0III", "1995ApJS...99..135A", "composite spectrum"),
-    "HD114886": ("O9-B0V", "2019AJ....158...46B", "binary; modern classification"),
     "HD144217": ("B0.5V", "1968ApJS...17..371L",
                  "bet01 Sco; SIMBAD's adopted source is not in its measurement list"),
+    # After a visual comparison of the 437 nm spectra with classification standards
+    # (projects/dr5_paper/plot_sptype_spectra.py, 2026-12-04): the rule-based type
+    # clearly disagrees with the spectrum. (HD 114886 and HD 124314 now get their
+    # GOSSS type and HD 36695 SIMBAD's adopted type by the rules, after the missing
+    # rows were added to parameters.csv.)
+    "HD61827": ("B3Iab:", "1976AJ.....81..225M",
+                "no He II, Si II and Mg II present: mid-B supergiant, not O8/9 (Houk)"),
+    "HD185859": ("B0.5Ia", "1968ApJS...17..371L",
+                 "Si IV and strong Si III/O II: B0.5 Ia, not B3 (Dark Dust)"),
+    "HD179406": ("B3V", "1968ApJS...17..371L",
+                 "20 Aql: dwarf spectrum, not class II (Houk)"),
+    "HD161056": ("B1.5V", "1968ApJS...17..371L",
+                 "broad lines, strong He I: early-B dwarf, not B3 II/III (Houk)"),
+    "HD40111": ("B1Ib", "1968ApJS...17..371L",
+                "139 Tau: metal lines weaker than the B1 Ia standard (Dark Dust gives Ia)"),
+    "HD171957": ("B9IV", "1969AJ.....74..375C",
+                 "broad Balmer wings: not class II/III (Houk)"),
 }
 
 
