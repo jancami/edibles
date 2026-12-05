@@ -41,6 +41,10 @@ class EdiblesSpectrum:
             will not be updated by the functions
         raw_flux (1darray): The flux data for the spectrum,
             will not be updated by the functions
+        raw_flux_error, flux_error (1darray): Per-pixel flux uncertainty (DR5 only);
+            flux_error is cut to the current window like flux
+        raw_flat, flat (1darray): Flat-field/blaze response (DR5 only); very low values
+            mark the unreliable order edges
         raw_grid (1darray): A grid covering the entire spectral range used for interpolation
         raw_sky_wave (1darray): Telluric transmission data covering the entire spectral range
         raw_sky_flux (1darray): Telluric transmission data covering the entire spectral range
@@ -102,6 +106,15 @@ class EdiblesSpectrum:
                 self.flux = hdulist[1].data['FLUX']
                 self.raw_wave = np.copy(self.wave)
                 self.raw_flux = np.copy(self.flux)
+                # Per-pixel uncertainty and flat-field (blaze) response; the flat
+                # drops steeply towards the order edges and flags unreliable pixels.
+                columns = hdulist[1].columns.names
+                if 'FLUX_ERROR' in columns:
+                    self.flux_error = hdulist[1].data['FLUX_ERROR']
+                    self.raw_flux_error = np.copy(self.flux_error)
+                if 'FLAT' in columns:
+                    self.flat = hdulist[1].data['FLAT']
+                    self.raw_flat = np.copy(self.flat)
 
             else:
                 self.flux = hdulist[0].data
@@ -212,6 +225,14 @@ class EdiblesSpectrum:
         self.bary_wave = self.raw_bary_wave[b_idx]
         self.bary_flux = self.raw_flux[b_idx]
 
+        # Uncertainty and flat (DR5 only), cut to the same windows as the flux
+        if hasattr(self, 'raw_flux_error'):
+            self.flux_error = self.raw_flux_error[t_idx]
+            self.bary_flux_error = self.raw_flux_error[b_idx]
+        if hasattr(self, 'raw_flat'):
+            self.flat = self.raw_flat[t_idx]
+            self.bary_flat = self.raw_flat[b_idx]
+
         try:
             # Sky transmission data
             sky_idx = np.where(np.logical_and(self.raw_sky_wave > xmin, self.raw_sky_wave < xmax))
@@ -292,10 +313,18 @@ class EdiblesSpectrum:
         b_idx = np.where(np.logical_and(self.bary_wave > zoom_xmin, self.bary_wave < zoom_xmax))
         self.bary_wave = self.bary_wave[b_idx]
         self.bary_flux = self.flux[b_idx]
+        if hasattr(self, 'flux_error'):
+            self.bary_flux_error = self.flux_error[b_idx]
+        if hasattr(self, 'flat'):
+            self.bary_flat = self.flat[b_idx]
 
         t_idx = np.where(np.logical_and(self.wave > zoom_xmin, self.wave < zoom_xmax))
         self.wave = self.wave[t_idx]
         self.flux = self.flux[t_idx]
+        if hasattr(self, 'flux_error'):
+            self.flux_error = self.flux_error[t_idx]
+        if hasattr(self, 'flat'):
+            self.flat = self.flat[t_idx]
 
         try:
             sky_idx = np.where(np.logical_and(self.raw_sky_wave > zoom_xmin,
